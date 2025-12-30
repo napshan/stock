@@ -1,0 +1,5 @@
+{
+  "name": "Trading Academy AI",
+  "description": "An interactive technical analysis education platform featuring real-time simulation, indicator backtesting, and AI-powered trend analysis using Gemini.",
+  "requestFramePermissions": []
+}
